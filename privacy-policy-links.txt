@@ -1,0 +1,20 @@
+Hierarchical Element Hider
+https://github.com/AlexViktorAV/chrome-addons-alexviktor-pp/blob/main/addons/pp-hierarchical-element-hider/index.html
+
+Twitch Convenience Tools
+https://github.com/AlexViktorAV/chrome-addons-alexviktor-pp/blob/main/addons/pp-twitch-convenience-tools/index.html
+
+Willhaben AI Tools
+https://github.com/AlexViktorAV/chrome-addons-alexviktor-pp/blob/main/addons/pp-willhaben-ai-tools/index.html
+
+MNCMP Highlighter
+https://github.com/AlexViktorAV/chrome-addons-alexviktor-pp/blob/main/addons/pp-mark-note-snap-port-save/index.html
+
+Gemini UI Enhancer
+https://github.com/AlexViktorAV/chrome-addons-alexviktor-pp/blob/main/addons/pp-gemini-ui-enhancer/index.html
+
+Open in Epic Games Launcher
+https://github.com/AlexViktorAV/chrome-addons-alexviktor-pp/blob/main/addons/pp-open-in-epic-games-launcher/index.html
+
+Mobile View Per Site
+https://github.com/AlexViktorAV/chrome-addons-alexviktor-pp/blob/main/addons/pp-mobile-view-per-site/index.html
