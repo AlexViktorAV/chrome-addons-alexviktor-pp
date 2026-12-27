@@ -1,4 +1,4 @@
-# pp-mark-note-snap-port-save# ✒️ MNCMP Highlighter
+# pp-mark-note-snap-port-save# ✒️ MNSPS Highlighter
 
 A privacy-focused Chrome Extension built to provide robust on-page text highlighting, precision note-anchoring architecture, and screenshot stitching systems.
 
